@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RefactoringDemos", "RefactoringDemos\RefactoringDemos.csproj", "{C70DD087-6D3E-4660-99B6-1D2884B3FF3F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeSnippetDemos", "CodeSnippetDemos\CodeSnippetDemos.csproj", "{DA0FC9E6-ED5B-4E16-8EA6-CF36D1110A86}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C70DD087-6D3E-4660-99B6-1D2884B3FF3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C70DD087-6D3E-4660-99B6-1D2884B3FF3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C70DD087-6D3E-4660-99B6-1D2884B3FF3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C70DD087-6D3E-4660-99B6-1D2884B3FF3F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA0FC9E6-ED5B-4E16-8EA6-CF36D1110A86}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA0FC9E6-ED5B-4E16-8EA6-CF36D1110A86}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA0FC9E6-ED5B-4E16-8EA6-CF36D1110A86}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA0FC9E6-ED5B-4E16-8EA6-CF36D1110A86}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

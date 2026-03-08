@@ -1,0 +1,26 @@
+## .NET Core
+**/bin/
+**/obj/
+*.exe
+*.dll
+*.pdb
+
+## Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+## JetBrains (Rider)
+.idea/
+*.iml
+_ReSharper.Caches/
+
+## OS-specific
+.DS_Store
+Thumbs.db
+
+## Packages
+/packages/
+/node_modules/
