@@ -4,7 +4,8 @@ class Program
 {
     static void Main(string[] args)
     {
-        Product product = new(description: "Seafood");
-        WriteLine(product.Description);
+      Product product = new(description: "Seafood");
+      WriteLine(product.Description);
     }
+    
 }
